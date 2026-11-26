@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="622" viewBox="0 0 420 622"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">同一任务的五次试验，按两种标准计分</title>
+  <desc id="desc">每次试验都重置到相同的初始状态。A、B、D 通过，C、E 失败。
+    从这五条记录中等可能地选两条，不放回、不计顺序，共十种组合。
+    AB、AD、BD 两次都通过，AC、AE、BC、BE、CD、DE 恰好通过一次，
+    CE 两次都失败。这个样本给出的 pass@2 估计是十分之九，pass^2 估计是十分之三。</desc>
+  <style>
+    text { fill: #302e28; font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+    .heading { font: 500 29px Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+    .note { fill: #5e5d59; font-size: 18px; }
+    .code { font: 22px ui-monospace, Menlo, Consolas, monospace; }
+    .status { font-size: 17px; }
+    .row { font-size: 19px; }
+    .pair { font: 19px ui-monospace, Menlo, Consolas, monospace; }
+    .number { fill: #944222; font: 500 38px Georgia, serif; }
+  </style>
+  <rect width="420" height="622" rx="12" fill="#faf9f5"/>
+  <path d="M24 21h43" stroke="#c96442" stroke-width="3"/>
+  <text x="24" y="62" class="heading">同一任务，五次试验</text>
+  <text x="24" y="95" class="note">每次都从相同的初始状态开始。</text>
+  <g text-anchor="middle">
+    <rect x="24" y="118" width="65" height="65" rx="5" fill="#efe4d7"/>
+    <rect x="101" y="118" width="65" height="65" rx="5" fill="#efe4d7"/>
+    <rect x="178" y="118" width="65" height="65" rx="5" fill="#faf9f5" stroke="#bab6ab" stroke-dasharray="4 3"/>
+    <rect x="255" y="118" width="65" height="65" rx="5" fill="#efe4d7"/>
+    <rect x="332" y="118" width="65" height="65" rx="5" fill="#faf9f5" stroke="#bab6ab" stroke-dasharray="4 3"/>
+    <g class="code">
+      <text x="56.5" y="146">A</text><text x="133.5" y="146">B</text>
+      <text x="210.5" y="146">C</text><text x="287.5" y="146">D</text>
+      <text x="364.5" y="146">E</text>
+    </g>
+    <g class="status">
+      <text x="56.5" y="171">通过</text><text x="133.5" y="171">通过</text>
+      <text x="210.5" y="171">失败</text><text x="287.5" y="171">通过</text>
+      <text x="364.5" y="171">失败</text>
+    </g>
+  </g>
+  <text x="24" y="233" class="heading">任选两次，有十种组合</text>
+  <text x="24" y="265" class="note">不放回，不计顺序，每组等权。</text>
+  <path d="M24 289h372 M24 340h372 M24 413h372 M24 464h372" stroke="#d1cfc5"/>
+  <g class="row">
+    <text x="24" y="321">两次都通过</text>
+    <text x="24" y="381">恰好通过一次</text>
+    <text x="24" y="445">两次都失败</text>
+  </g>
+  <g class="pair" fill="#4d4c48" text-anchor="middle">
+    <text x="186" y="321">AB</text><text x="233" y="321">AD</text><text x="280" y="321">BD</text>
+    <text x="186" y="368">AC</text><text x="233" y="368">AE</text><text x="280" y="368">BC</text>
+    <text x="186" y="394">BE</text><text x="233" y="394">CD</text><text x="280" y="394">DE</text>
+    <text x="186" y="445">CE</text>
+  </g>
+  <g class="row" text-anchor="end">
+    <text x="396" y="321">3 组</text><text x="396" y="381">6 组</text><text x="396" y="445">1 组</text>
+  </g>
+  <path d="M210 487v104" stroke="#d1cfc5"/>
+  <g text-anchor="middle">
+    <text x="111" y="510" class="code">pass@2</text>
+    <text x="309" y="510" class="code">pass^2</text>
+    <text x="111" y="548" class="number">9 / 10</text>
+    <text x="309" y="548" class="number">3 / 10</text>
+    <text x="111" y="579" class="row">至少一次通过</text>
+    <text x="309" y="579" class="row">两次都通过</text>
+  </g>
+  <text x="210" y="609" text-anchor="middle" class="note">这两个估计值均来自图中的五条记录。</text>
+</svg>
